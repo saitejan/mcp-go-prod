@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "tools": {
+    "add_note": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false
+      },
+      "description": "Save a short note for the caller.",
+      "inputSchema": {
+        "properties": {
+          "text": {
+            "description": "The note, up to 500 characters.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "type": "object"
+      },
+      "name": "add_note"
+    },
+    "list_notes": {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      },
+      "description": "List the caller's notes, newest last.",
+      "inputSchema": {
+        "properties": {},
+        "required": [],
+        "type": "object"
+      },
+      "name": "list_notes"
+    }
+  }
+}
